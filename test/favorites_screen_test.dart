@@ -17,19 +17,19 @@ void main() {
       await FavoritesStorage.init();
 
       await tester.pumpWidget(const MaterialApp(home: FavoritesScreen()));
-      expect(find.text('MY favorite:0'), findsOneWidget);
+      expect(find.text('Your favorites 0'), findsOneWidget);
 
       await FavoritesStorage.toggle('52772');
       await tester.pump();
-      expect(find.text('MY favorite:1'), findsOneWidget);
+      expect(find.text('Your favorites 1'), findsOneWidget);
 
       await FavoritesStorage.init();
       await tester.pump();
-      expect(find.text('MY favorite:1'), findsOneWidget);
+      expect(find.text('Your favorites 1'), findsOneWidget);
 
       await FavoritesStorage.toggle('52772');
       await tester.pump();
-      expect(find.text('MY favorite:0'), findsOneWidget);
+      expect(find.text('Your favorites 0'), findsOneWidget);
     },
   );
 }

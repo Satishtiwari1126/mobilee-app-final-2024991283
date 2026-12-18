@@ -33,7 +33,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
         appBar: AppBar(
             title: ValueListenableBuilder<int>(
                 valueListenable: FavoritesStorage.favoriteCount,
-                builder: (context, count, _) => Text('MY favorite:$count')),
+                builder: (context, count, _) => Text('Your favorites $count')),
             actions: [
               IconButton(
                   onPressed: () => setState(() => future = load()),
